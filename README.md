@@ -40,8 +40,6 @@ The project uses an Ubuntu EC2 administration host, two EC2 worker nodes, and tw
 
 ## 🏗️ Architecture
 
-![AWS EKS NGINX Architecture](diagrams/architecture.png)
-
 ### Application traffic flow
 
 ```text
@@ -208,15 +206,16 @@ Expected result: **Welcome to nginx!**
 
 ## 📸 Screenshots
 
-Add your actual project screenshots to the `screenshots/` directory to document the following milestones:
+<img width="940" height="587" alt="image" src="https://github.com/user-attachments/assets/3a260f84-4b1b-4911-af4d-3d4db3f773e5" />
 
-| Milestone | Evidence |
-| --- | --- |
-| Administration host | EC2 instance and installed CLI tools |
-| Cluster provisioning | EKS cluster and ready worker nodes |
-| Application deployment | Running pods and deployment status |
-| External access | LoadBalancer Service and AWS load balancer |
-| Final validation | NGINX welcome page |
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/143f0f52-45f6-44ad-9db3-0c13f132b349" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/f9194fb6-f458-41fd-bf68-b81eba56f4a6" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/8e9da8b9-e7e0-48cc-9915-c1576772459e" />
+
+<img width="940" height="586" alt="image" src="https://github.com/user-attachments/assets/3550c96f-a270-48c7-9073-fd668395bfa3" />
+
 
 ## 🔧 Troubleshooting
 
