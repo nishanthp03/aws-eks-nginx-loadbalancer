@@ -107,8 +107,6 @@ aws-eks-nginx-loadbalancer/
 ├── README.md
 ├── installation.md
 ├── ARCHITECTURE.md
-├── TROUBLESHOOTING.md
-├── INTERVIEW-QUESTIONS.md
 ├── LICENSE
 ├── .gitignore
 ├── kubernetes/
