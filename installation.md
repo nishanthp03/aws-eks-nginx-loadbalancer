@@ -374,7 +374,7 @@ The Deployment is responsible for creating and managing the NGINX Pods. Kubernet
 Create a file named **deployment.yaml**.
 
 ```bash
-nano deployment.yaml
+vi deployment.yaml
 ```
 
 Paste the following YAML.
@@ -467,7 +467,7 @@ A LoadBalancer Service selects pods using `app: nginx` and requests an AWS load 
 Create a file named **service.yaml**.
 
 ```bash
-nano service.yaml
+vi service.yaml
 ```
 
 Paste the following YAML.
